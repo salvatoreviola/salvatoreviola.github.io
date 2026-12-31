@@ -4,6 +4,10 @@ title: "Teaching"
 
 ## Universitat de Barcelona
 
+**Business Econometrics** (BS in Business)  
+  Teaching Assistant of Prof. Ernest Miguelez  
+  *Fall 2025, 2026*
+
 **Introduction to Stata and Matlab** (MSc in Economics)  
   Co-instructor with Prof. Rafael Serrano-Quintero  
   *Fall 2023, 2024, 2025 (12 hours)*  

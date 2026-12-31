@@ -1,9 +1,9 @@
 ---
-title: "CV"
+title: "Curriculum Vitae"
 ---
 
-# Curriculum Vitae
+[View CV (PDF)](files/CV___Salvatore_Viola.pdf){.button}
 
-[View CV (PDF)](files/CV___Salvatore_Viola.pdf)
-
-
+```{=html}
+<iframe class="cv-frame" src="files/CV___Salvatore_Viola.pdf#pagemode=none&navpanes=0&view=FitH" title="CV of Salvatore Viola"></iframe>
+```

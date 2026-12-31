@@ -1,65 +1,44 @@
 [
   {
-    "objectID": "03-cv.html",
-    "href": "03-cv.html",
-    "title": "CV",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Salvatore Viola",
     "section": "",
-    "text": "Curriculum Vitae\nView CV (PDF)"
-  },
-  {
-    "objectID": "01-research.html",
-    "href": "01-research.html",
-    "title": "Research",
-    "section": "",
-    "text": "From Disaster to Discovery: Regional Responses to Climate Shocks in Science and Innovation\nwith Ernest Miguelez and Rosina Moreno"
-  },
-  {
-    "objectID": "01-research.html#works-in-progress",
-    "href": "01-research.html#works-in-progress",
-    "title": "Research",
-    "section": "",
-    "text": "From Disaster to Discovery: Regional Responses to Climate Shocks in Science and Innovation\nwith Ernest Miguelez and Rosina Moreno"
-  },
-  {
-    "objectID": "01-research.html#working-papers",
-    "href": "01-research.html#working-papers",
-    "title": "Research",
-    "section": "Working Papers",
-    "text": "Working Papers\nMigrant Inventors and Environmental-Related Technologies: A Life Cycle Perspective in the U.S.\n(AQR WP 2025/8) with Ernest Miguelez, Rosina Moreno, Davide Consoli, and Francois Perruchas\nAbstract:\n\nOne important factor in addressing climate change is the development and deployment of environmental-related, or green, technologies (GT). Green technologies are distinct and require specific conditions for development, which vary by their level of technological maturity. Recent studies have focused on the role of migrant inventors in creating these conditions and spurring regional diversification into new technological domains. Regional diversification helps regions avoid lock-in and even escape fossil fuel dependencies. While the contribution of migrants to science and innovation is well documented, little is known about their role in the domain of GT. To fill this gap, we investigate the role of U.S.-based migrant inventors in regional GT diversification using USPTO patent data from 1990 to 2012. We find that migrant inventors are positively associated with regional GT diversification, and that this association depends on their previous patenting experience as well as the specializations of their countries of origin. With regard to technological maturity, while geographically diffused technologies rely on corresponding inventor experience, emergent technological diversification benefits from inventors from specialized countries. These findings highlight the bridging role of migrant inventors in international knowledge transfer and their importance for regional diversification into environmental-related technologies.\n\nRecommended citation:\nViola, Salvatore and Moreno, Rosina and Miguélez, Ernest and Consoli, Davide and Perruchas, François, Migrant Inventors and Environmental-Related Technologies: A Life Cycle Perspective in U.S. MSAs. Available at SSRN: https://ssrn.com/abstract=6435915 or http://dx.doi.org/10.2139/ssrn.6435915"
+    "text": "Salvatore Viola\nPhD Student in Economics, Universitat de Barcelona\n\n\n\n\n\n Email\n GitHub\n LinkedIn\n\n\n\nI am a fourth-year PhD Student in Economics at the Universitat de Barcelona (UB) affiliated with the Regional Quantitative Analysis Group (AQR-IREA). My PhD thesis is supervised jointly by Rosina Moreno and Ernest Miguelez.\nMy research interests include the geography of innovation and the economics of science. I am particularly interested in environmental-related science and innovation as well as how migration contributes to the global diffusion of knowledge.\nYou can find my CV here."
   },
   {
     "objectID": "02-teaching.html",
     "href": "02-teaching.html",
     "title": "Teaching",
     "section": "",
-    "text": "Introduction to Stata and Matlab (MSc in Economics)\nCo-instructor with Prof. Rafael Serrano-Quintero\nFall 2023, 2024, 2025 (12 hours)\nCourse materials\nEconometrics (BS in International Business)\nTeaching Assistant of Prof. Antonio Di Paolo\nSpring 2024, 2025 (14 hours)\nSpatial Econometrics (MSc in Economics)\nTeaching Assistant of Prof. Rosina Moreno\nSpring 2024 (6 hours)"
+    "text": "Business Econometrics (BS in Business)\nTeaching Assistant of Prof. Ernest Miguelez\nFall 2025, 2026\nIntroduction to Stata and Matlab (MSc in Economics)\nCo-instructor with Prof. Rafael Serrano-Quintero\nFall 2023, 2024, 2025 (12 hours)\nCourse materials\nEconometrics (BS in International Business)\nTeaching Assistant of Prof. Antonio Di Paolo\nSpring 2024, 2025 (14 hours)\nSpatial Econometrics (MSc in Economics)\nTeaching Assistant of Prof. Rosina Moreno\nSpring 2024 (6 hours)"
   },
   {
     "objectID": "02-teaching.html#universitat-de-barcelona",
     "href": "02-teaching.html#universitat-de-barcelona",
     "title": "Teaching",
     "section": "",
-    "text": "Introduction to Stata and Matlab (MSc in Economics)\nCo-instructor with Prof. Rafael Serrano-Quintero\nFall 2023, 2024, 2025 (12 hours)\nCourse materials\nEconometrics (BS in International Business)\nTeaching Assistant of Prof. Antonio Di Paolo\nSpring 2024, 2025 (14 hours)\nSpatial Econometrics (MSc in Economics)\nTeaching Assistant of Prof. Rosina Moreno\nSpring 2024 (6 hours)"
+    "text": "Business Econometrics (BS in Business)\nTeaching Assistant of Prof. Ernest Miguelez\nFall 2025, 2026\nIntroduction to Stata and Matlab (MSc in Economics)\nCo-instructor with Prof. Rafael Serrano-Quintero\nFall 2023, 2024, 2025 (12 hours)\nCourse materials\nEconometrics (BS in International Business)\nTeaching Assistant of Prof. Antonio Di Paolo\nSpring 2024, 2025 (14 hours)\nSpatial Econometrics (MSc in Economics)\nTeaching Assistant of Prof. Rosina Moreno\nSpring 2024 (6 hours)"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Salvatore Viola",
+    "objectID": "01-research.html",
+    "href": "01-research.html",
+    "title": "Research",
     "section": "",
-    "text": "Salvatore Viola     \n\nI am a third-year PhD Student in Economics at the Universitat de Barcelona (UB) affiliated with the Quantitative Regional Analysis Group (AQR-IREA). My PhD thesis is supervised jointly by Rosina Moreno and Ernest Miguelez.\nMy research interests include the geography of innovation and the economics of science. I am particularly interested in environmental-related science and innovation as well as how migration contributes to the global diffusion of knowledge."
+    "text": "From Disaster to Discovery: The Scientific Response to the 2005 Katrina Hurricane Season\n(IREA WP 2026/19, AQR WP 2026/09) with Ernest Miguelez and Rosina Moreno\n\n\nAbstract\n\nThis paper investigates how natural disasters shape the direction of science. Treating the 2005 US hurricane season, and Hurricane Katrina in particular, as an exogenous shock, we estimate its effects on regional scientific output and on specialization in hurricane- and climate change-related research. We assign OpenAlex publication data to US Core-Based Statistical Areas (CBSAs) and identify affected regions using residential damage reports from the US Department of Housing and Urban Development (HUD). Our difference-in-differences estimates show that affected regions were 14 percentage points more likely to specialize in hurricane-related research, nearly doubling their pre-Katrina rate, and produced an estimated 90 more hurricane publications a year than they would have otherwise. This effect persisted for about six years post-disaster, resulting mostly from increases in hurricane research, while climate change-related publications declined, continuing a trend that began before 2005. Effects were stronger in regions with higher pre-disaster relatedness density and a more diverse research base. Local researchers from affected regions led the response, with some support from collaborations with research-intensive universities elsewhere, while the effect of recorded grant funding remains unclear. Within hurricane research, affected regions shifted toward social and health topics and away from those with an environmental focus. Our findings offer new evidence on the directional response of science to climate-related natural disasters, suggesting that building existing research capacity in specific local vulnerabilities, maintaining a diverse scientific base and supporting interregional ties may strengthen regional scientific resilience.\n\n\n\nRecommended citation\n\nViola, Salvatore, Ernest Miguélez, and Rosina Moreno (2026). “From Disaster to Discovery: The Scientific Response to the 2005 Katrina Hurricane Season.” IREA Working Paper 2026/19, AQR Working Paper 2026/09, Universitat de Barcelona. https://www.ub.edu/irea/working_papers/2026/202619.pdf\n\nMigrant Inventors and Environmental-Related Technologies: A Life Cycle Perspective in the U.S.\n(Submitted, AQR WP 2025/8) with Ernest Miguelez, Rosina Moreno, Davide Consoli, and François Perruchas\n\n\nAbstract\n\nDeveloping and deploying green technologies (GTs) is central to addressing climate change, but the capabilities required to enter these fields vary with technological maturity. Migrant inventors may help regions access external knowledge and develop new technological specializations, yet their contribution to green diversification across stages of technological development remains insufficiently understood. We investigate this relationship across U.S. metropolitan areas using USPTO patent data and inventor nationality information from Patent Cooperation Treaty (PCT) applications for 1990–2012. Migrant inventors’ presence, prior patenting experience abroad and origin-country technological specialization are positively associated with regional GT diversification. Their presence is associated with diversification across all stages of technological maturity. Origin-country specialization is particularly relevant during emergence, with statistically significant differences across stages. Prior experience abroad is positively associated with diversification during diffusion, although its association does not differ significantly across stages. These findings are consistent with the tenet that migrant inventors act as bridges to international knowledge, and suggest that the relevance of origin-country expertise varies over the technological life cycle, helping explain how regions develop new green technological specializations.\n\n\n\nRecommended citation\n\nViola, Salvatore and Moreno, Rosina and Miguélez, Ernest and Consoli, Davide and Perruchas, François, Migrant Inventors and Environmental-Related Technologies: A Life Cycle Perspective in U.S. MSAs. Available at SSRN: https://ssrn.com/abstract=6435915 or http://dx.doi.org/10.2139/ssrn.6435915"
   },
   {
-    "objectID": "04-more.html",
-    "href": "04-more.html",
-    "title": "More Stuff",
+    "objectID": "01-research.html#working-papers",
+    "href": "01-research.html#working-papers",
+    "title": "Research",
     "section": "",
-    "text": "This GitHub repository provides an overview of how to manage an empirical research project within VS Code. You can run Python scripts, edit and compile Latex documents, and even run code in Stata. If maintaining all of this through one application on you computer sounds interesting, take a look here!"
+    "text": "From Disaster to Discovery: The Scientific Response to the 2005 Katrina Hurricane Season\n(IREA WP 2026/19, AQR WP 2026/09) with Ernest Miguelez and Rosina Moreno\n\n\nAbstract\n\nThis paper investigates how natural disasters shape the direction of science. Treating the 2005 US hurricane season, and Hurricane Katrina in particular, as an exogenous shock, we estimate its effects on regional scientific output and on specialization in hurricane- and climate change-related research. We assign OpenAlex publication data to US Core-Based Statistical Areas (CBSAs) and identify affected regions using residential damage reports from the US Department of Housing and Urban Development (HUD). Our difference-in-differences estimates show that affected regions were 14 percentage points more likely to specialize in hurricane-related research, nearly doubling their pre-Katrina rate, and produced an estimated 90 more hurricane publications a year than they would have otherwise. This effect persisted for about six years post-disaster, resulting mostly from increases in hurricane research, while climate change-related publications declined, continuing a trend that began before 2005. Effects were stronger in regions with higher pre-disaster relatedness density and a more diverse research base. Local researchers from affected regions led the response, with some support from collaborations with research-intensive universities elsewhere, while the effect of recorded grant funding remains unclear. Within hurricane research, affected regions shifted toward social and health topics and away from those with an environmental focus. Our findings offer new evidence on the directional response of science to climate-related natural disasters, suggesting that building existing research capacity in specific local vulnerabilities, maintaining a diverse scientific base and supporting interregional ties may strengthen regional scientific resilience.\n\n\n\nRecommended citation\n\nViola, Salvatore, Ernest Miguélez, and Rosina Moreno (2026). “From Disaster to Discovery: The Scientific Response to the 2005 Katrina Hurricane Season.” IREA Working Paper 2026/19, AQR Working Paper 2026/09, Universitat de Barcelona. https://www.ub.edu/irea/working_papers/2026/202619.pdf\n\nMigrant Inventors and Environmental-Related Technologies: A Life Cycle Perspective in the U.S.\n(Submitted, AQR WP 2025/8) with Ernest Miguelez, Rosina Moreno, Davide Consoli, and François Perruchas\n\n\nAbstract\n\nDeveloping and deploying green technologies (GTs) is central to addressing climate change, but the capabilities required to enter these fields vary with technological maturity. Migrant inventors may help regions access external knowledge and develop new technological specializations, yet their contribution to green diversification across stages of technological development remains insufficiently understood. We investigate this relationship across U.S. metropolitan areas using USPTO patent data and inventor nationality information from Patent Cooperation Treaty (PCT) applications for 1990–2012. Migrant inventors’ presence, prior patenting experience abroad and origin-country technological specialization are positively associated with regional GT diversification. Their presence is associated with diversification across all stages of technological maturity. Origin-country specialization is particularly relevant during emergence, with statistically significant differences across stages. Prior experience abroad is positively associated with diversification during diffusion, although its association does not differ significantly across stages. These findings are consistent with the tenet that migrant inventors act as bridges to international knowledge, and suggest that the relevance of origin-country expertise varies over the technological life cycle, helping explain how regions develop new green technological specializations.\n\n\n\nRecommended citation\n\nViola, Salvatore and Moreno, Rosina and Miguélez, Ernest and Consoli, Davide and Perruchas, François, Migrant Inventors and Environmental-Related Technologies: A Life Cycle Perspective in U.S. MSAs. Available at SSRN: https://ssrn.com/abstract=6435915 or http://dx.doi.org/10.2139/ssrn.6435915"
   },
   {
-    "objectID": "04-more.html#economic-research-project-template",
-    "href": "04-more.html#economic-research-project-template",
-    "title": "More Stuff",
+    "objectID": "03-cv.html",
+    "href": "03-cv.html",
+    "title": "Curriculum Vitae",
     "section": "",
-    "text": "This GitHub repository provides an overview of how to manage an empirical research project within VS Code. You can run Python scripts, edit and compile Latex documents, and even run code in Stata. If maintaining all of this through one application on you computer sounds interesting, take a look here!"
+    "text": "View CV (PDF)"
   }
 ]

@@ -1,12 +1,16 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - "*.qmd"
+    - "!04-more.qmd"   # hidden for now: delete this line to bring the page back
 
 website:
   title: "Salvatore Viola"
   navbar:
-    background: dark
-    left:
+    background: white
+    foreground: "#10273d"
+    right:
       - href: index.qmd
         text: Home
       - href: 01-research.qmd
@@ -15,8 +19,21 @@ website:
         text: Teaching
       - href: 03-cv.qmd
         text: CV
-      - href: 04-more.qmd
-        text: More Stuff
+      # - href: 04-more.qmd   # hidden for now: uncomment these two lines too
+      #   text: More Stuff
+  page-footer:
+    left: |
+      [![Universitat de Barcelona](/images/logo-ub.svg){.logo-ub}](https://web.ub.edu/) [![UB School of Economics](/images/logo-ubse.png){.logo-ubse}](https://www.ub.edu/school-economics/) [![AQR, Regional Quantitative Analysis Group](/images/logo-aqr.png){.logo-aqr}](https://www.ub.edu/aqr/)
+    right:
+      - icon: envelope-fill
+        href: mailto:sviola@ub.edu
+        aria-label: Email
+      - icon: github
+        href: https://github.com/salvatoreviola
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/salvatore-viola-03078a1b8/
+        aria-label: LinkedIn
 
 format:
   html:
@@ -24,6 +41,5 @@ format:
       - cosmo
       - brand
     css: styles.css
-    toc: true
-
-
+    toc: false
+    anchor-sections: false
